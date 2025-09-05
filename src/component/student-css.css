@@ -1,0 +1,166 @@
+/* student-css.css */
+
+/* 🌸 พื้นหลังพาสเทลเคลื่อนไหว + กลิตเตอร์วิ้งวับ */
+body {
+  background: linear-gradient(135deg, #ffd6ec, #d0f0ff, #f3e5ff);
+  background-size: 300% 300%;
+  animation: gradientAnimation 10s ease infinite;
+  margin: 0;
+  font-family: 'Comic Sans MS', 'Segoe UI', cursive;
+  position: relative;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+  opacity: 0.3;
+  animation: glitter 20s linear infinite;
+  z-index: 0;
+}
+
+@keyframes glitter {
+  from { background-position: 0 0; }
+  to { background-position: 1000px 1000px; }
+}
+
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🌸 กล่องการ์ด */
+.studentCard {
+  margin: 40px auto;
+  width: 300px;
+  border-radius: 18px;
+  border: 5px solid #e5c7ff;
+  background-color: #fff;
+  box-shadow: 0 6px 15px rgba(166, 107, 255, 0.3);
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* 🌸 รูปภาพอยู่ตรงกลาง */
+.img-container {
+  position: relative;
+  display: flex;
+  justify-content: center; /* จัดกลางแนวนอน */
+  align-items: center;     
+  margin: 15px auto;
+}
+
+.student-img {
+  width: 180px;
+  height: 240px;
+  border: 6px solid #dcb9ff;        /* กรอบม่วงพาสเทล */
+  border-radius: 18px;
+  box-shadow: 0 0 18px rgba(166, 107, 255, 0.5); /* เงาเรือง */
+  display: block;
+  object-fit: cover;                /* ให้ภาพไม่บิด */
+  background-color: #fff;           /* กันภาพทะลุ */
+}
+/* 🌸 อิโมจิชิดติดรูปภาพ */
+.emoji-flower, .emoji-strawberry {
+  position: absolute;
+  font-size: 30px;
+}
+
+.emoji-flower {
+  top: 0px;      /* ชิดด้านบนของรูป */
+  left: 0px;     /* ชิดด้านซ้ายของรูป */
+}
+
+.emoji-strawberry {
+  bottom: 0px;   /* ชิดด้านล่างของรูป */
+  right: 0px;    /* ชิดด้านขวาของรูป */
+}
+
+/* 🌸 อิโมจิสติ๊กเกอร์ ข้างกรอบ */
+.emoji-sticker, .emoji-sticker-2 {
+  font-size: 26px;
+  background: white;
+  border-radius: 50%;
+  padding: 6px;
+  box-shadow: 0 0 10px rgba(180, 180, 180, 0.6);
+  animation: float 3s ease-in-out infinite;
+}
+
+.emoji-sticker {
+  position: absolute;
+  left: -38px;
+  top: 40%;
+}
+
+.emoji-sticker-2 {
+  position: absolute;
+  right: -38px;
+  top: 40%;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* 🌸 ข้อความอลังการ */
+.Stname, .Stno, .Stsec {
+  font-size: 1.1rem;
+  color: #fff;
+  text-align: center;
+  padding: 8px 14px;
+  border-radius: 12px;
+  display: block;
+  margin: 12px auto;
+  width: fit-content;
+  font-family: 'Comic Sans MS', 'Segoe UI', cursive;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+
+  /* กรอบอลังการ */
+  background: linear-gradient(135deg, #dcb9ff, #ffb6f0, #a1e8ff);
+  border: 3px solid transparent;
+  border-image: linear-gradient(135deg, #b07cff, #ff8fd6, #84d8ff) 1;
+  box-shadow: 
+    0 0 8px rgba(166, 107, 255, 0.6),
+    0 0 15px rgba(255, 100, 200, 0.4);
+}
+
+.Stname::before { content: "💜🎀 "; }
+.Stname::after  { content: " 🎀💜"; }
+.Stno::before   { content: "🍭✨ "; }
+.Stno::after    { content: " ✨🦄"; }
+.Stsec::before  { content: "🌸💫 "; }
+.Stsec::after   { content: " 💫🌸"; }
+
+/* 🌸 หัวข้อ */
+.her {
+  font-size: 2rem;
+  color: #fff;
+  text-align: center;
+  margin: 20px auto;
+  padding: 10px 20px;
+  border-radius: 18px;
+  width: fit-content;
+  font-family: 'Comic Sans MS', 'Segoe UI', cursive;
+
+  background: linear-gradient(135deg, #c084fc, #e879f9, #f9a8d4);
+  box-shadow: 
+    0 0 10px rgba(192, 132, 252, 0.6),
+    0 0 20px rgba(232, 121, 249, 0.5);
+}
+
+
+
+
+
+
+
+
+
+
